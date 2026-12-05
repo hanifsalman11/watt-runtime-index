@@ -668,5 +668,15 @@
     "running_watts": 350,
     "surge_watts": 900,
     "date": "2026-11-26"
+  },
+  {
+    "appliance_name": "Portable Ac",
+    "slug": "portable-ac-wattage-runtime-calculator",
+    "title": "Portable Ac Wattage, Runtime Calculator & Solar Generator Sizing (2026)",
+    "description": "Calculate exact running watts, starting surge watts, and battery backup runtime for a Portable Ac. Find the exact LiFePO4 solar generator size required.",
+    "category": "Home & Off-Grid Power",
+    "running_watts": 350,
+    "surge_watts": 900,
+    "date": "2026-12-05"
   }
 ]
