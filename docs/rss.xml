@@ -7,6 +7,12 @@
     <atom:link href="https://hanifsalman11.github.io/watt-runtime-index/rss.xml" rel="self" type="application/rss+xml" />
     <atom:link href="https://pubsubhubbub.appspot.com/" rel="hub" />
     <item>
+      <title>Tankless Water Heater Wattage, Runtime Calculator & Solar Generator Sizing (2026)</title>
+      <link>https://hanifsalman11.github.io/watt-runtime-index/tankless-water-heater-wattage-runtime-calculator.html</link>
+      <guid>https://hanifsalman11.github.io/watt-runtime-index/tankless-water-heater-wattage-runtime-calculator.html</guid>
+      <description>Calculate exact running watts, starting surge watts, and battery backup runtime for a Tankless Water Heater. Find the exact LiFePO4 solar generator size required.</description>
+    </item>
+    <item>
       <title>Gas Furnace Wattage, Runtime Calculator & Solar Generator Sizing (2026)</title>
       <link>https://hanifsalman11.github.io/watt-runtime-index/gas-furnace-wattage-runtime-calculator.html</link>
       <guid>https://hanifsalman11.github.io/watt-runtime-index/gas-furnace-wattage-runtime-calculator.html</guid>
@@ -179,12 +185,6 @@
       <link>https://hanifsalman11.github.io/watt-runtime-index/freezer-wattage-runtime-calculator.html</link>
       <guid>https://hanifsalman11.github.io/watt-runtime-index/freezer-wattage-runtime-calculator.html</guid>
       <description>Calculate exact running watts (350W), starting surge watts (900W), and battery backup runtime for a Freezer. Find the right LiFePO4 power station size.</description>
-    </item>
-    <item>
-      <title>1500 Sq Ft House Wattage, Runtime Calculator & Solar Generator Sizing (2026)</title>
-      <link>https://hanifsalman11.github.io/watt-runtime-index/1500-sq-ft-house-wattage-runtime-calculator.html</link>
-      <guid>https://hanifsalman11.github.io/watt-runtime-index/1500-sq-ft-house-wattage-runtime-calculator.html</guid>
-      <description>Calculate exact running watts (350W), starting surge watts (900W), and battery backup runtime for a 1500 Sq Ft House. Find the right LiFePO4 power station size.</description>
     </item>
   </channel>
 </rss>
